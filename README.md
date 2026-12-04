@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/ReDantotsu](https://github.com/MarshMeadow/ReDantotsu)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # ReDantotsu
 
 <p align="center">
