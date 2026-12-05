@@ -1,4 +1,5 @@
 > **Backup/clone of [MarshMeadow/ReDantotsu](https://github.com/MarshMeadow/ReDantotsu)** — mirrored copy for archival; development happens on the original repo.
+> **Fork of [AsrOfficialDev/ReDantotsu](https://github.com/AsrOfficialDev/ReDantotsu)** — this backup mirrors a fork; development happens on the upstream repo.
 
 ---
 
